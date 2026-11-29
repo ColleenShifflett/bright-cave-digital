@@ -1,0 +1,44 @@
+---
+/**
+ * Two boxes side by side, for "this vs. that".
+ * The left box is the common way (amber), the right is the better way (teal).
+ *
+ *   <Compare
+ *     left={{ label: 'Looks tested', items: ['Saw it in the debugger', 'Clicked it once'] }}
+ *     right={{ label: 'Actually tested', items: ['Expected result written first'] }}
+ *     caption="Optional caption" />
+ */
+import Figure from './Figure.astro';
+
+interface Side { label: string; items: string[] }
+interface Props { left: Side; right: Side; caption?: string }
+const { left, right, caption } = Astro.props;
+---
+<Figure caption={caption} label={`${left.label} compared with ${right.label}`}>
+  <div class="cmp">
+    {[{ side: left, tone: 'amber' }, { side: right, tone: 'teal' }].map(({ side, tone }) => (
+      <div class={`cmp-box cmp-${tone}`}>
+        <p class="cmp-label">{side.label}</p>
+        <ul>{side.items.map((i) => <li>{i}</li>)}</ul>
+      </div>
+    ))}
+  </div>
+</Figure>
+
+<style>
+  .cmp { display: grid; grid-template-columns: 1fr 1fr; gap: var(--bca-space-4); }
+  @media (max-width: 600px) { .cmp { grid-template-columns: 1fr; } }
+  .cmp-box { border: 1.5px dashed; border-radius: var(--bca-radius-md); padding: var(--bca-space-4) var(--bca-space-5); }
+  .cmp-amber { border-color: var(--bca-glow); background: #FDF6EA; }
+  .cmp-teal { border-color: var(--bca-clarity); background: #EAF5F4; }
+  .cmp-label {
+    margin: 0 0 var(--bca-space-2);
+    font-size: var(--bca-fs-caption);
+    font-weight: 700;
+    letter-spacing: var(--bca-tracking-eyebrow);
+    text-transform: uppercase;
+  }
+  .cmp-amber .cmp-label { color: #B45309; }
+  .cmp-teal .cmp-label { color: #0F766E; }
+  .cmp-box ul { margin: 0; padding-left: 1.2em; line-height: 1.6; }
+</style>

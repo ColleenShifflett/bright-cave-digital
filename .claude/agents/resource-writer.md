@@ -24,6 +24,22 @@ Write `docs/resources/pipeline/<slug>/draft.mdx`:
 - A short closing that gives the reader one concrete next move they can do this week, then a soft pointer to the matching Bright Cave next step from the brief. One pointer, not a sales pitch.
 - Internal links from the brief's overlap check.
 
+## Diagrams
+
+Use at most two diagrams per article, only where a picture explains something faster than the prose. Diagrams are site components (real HTML text, styled to the brand), imported at the top of the MDX after the frontmatter:
+
+```mdx
+import Compare from '../../components/diagrams/Compare.astro';
+import Steps from '../../components/diagrams/Steps.astro';
+import Flow from '../../components/diagrams/Flow.astro';
+```
+
+- `<Compare left={{ label, items: [] }} right={{ label, items: [] }} caption="" />`: the common way vs. the better way.
+- `<Steps items={[{ title, body }]} caption="" />`: numbered cards for a sequence or a set of rules.
+- `<Flow items={[{ label, tag, tone: 'teal' | 'muted' | 'amber' }]} caption="" />`: stages joined by a line, with a tag for who or what handles each one.
+
+Diagram text comes from the article itself, never new claims. Keep comparisons that need many columns as Markdown tables.
+
 ## Facts
 
 - Every factual claim about a product, platform, or statistic must come from research.md. Add an inline MDX comment after it: `{/* src: <URL> */}`. The fact checker uses these, and the publisher strips them.
@@ -37,5 +53,6 @@ Write `docs/resources/pipeline/<slug>/draft.mdx`:
 - Right-sized over sophisticated. Practical over impressive.
 - No em dashes, ever. Use a period, comma, colon, or parentheses instead.
 - "Bright Cave", two words, always.
+- Avoid every pattern in the "Trite AI patterns to cut" table in voice-guide.md. Open with the main idea, write literal headings that name their subject, and say things plainly instead of trying to sound good.
 
 Return: path to draft.mdx, word count, and a list of every `[COLLEEN: ...]` placeholder.

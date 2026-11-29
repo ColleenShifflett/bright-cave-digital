@@ -1,0 +1,33 @@
+---
+/**
+ * Wrapper for every diagram: a <figure> with an optional caption.
+ * Diagrams are real HTML text, so search engines, AI assistants, and
+ * screen readers can read them. Use inside MDX articles.
+ */
+interface Props {
+  caption?: string;
+  label?: string; // accessible name when there is no caption
+}
+const { caption, label } = Astro.props;
+---
+<figure class="dg" aria-label={caption ? undefined : label}>
+  <slot />
+  {caption && <figcaption class="dg-caption">{caption}</figcaption>}
+</figure>
+
+<style>
+  .dg {
+    margin: var(--bca-space-8) 0;
+    padding: var(--bca-space-6);
+    background: var(--bca-surface);
+    border: 1px solid var(--bca-border);
+    border-radius: var(--bca-radius-lg);
+    box-shadow: var(--bca-shadow-sm);
+  }
+  .dg-caption {
+    margin-top: var(--bca-space-4);
+    font-size: var(--bca-fs-small);
+    font-style: italic;
+    color: var(--bca-fg-muted);
+  }
+</style>

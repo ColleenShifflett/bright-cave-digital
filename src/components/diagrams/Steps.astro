@@ -1,0 +1,46 @@
+---
+/**
+ * Numbered cards, stacked. For a short sequence or a set of rules.
+ *
+ *   <Steps items={[
+ *     { title: 'Test when it should fire', body: 'Right action, right moment.' },
+ *     { title: "Test when it shouldn't" },
+ *   ]} caption="Optional caption" />
+ */
+import Figure from './Figure.astro';
+
+interface Step { title: string; body?: string }
+interface Props { items: Step[]; caption?: string; label?: string }
+const { items, caption, label = 'Steps' } = Astro.props;
+---
+<Figure caption={caption} label={label}>
+  <ol class="steps">
+    {items.map((s, i) => (
+      <li class="step">
+        <span class="step-num" aria-hidden="true">{i + 1}</span>
+        <div>
+          <p class="step-title">{s.title}</p>
+          {s.body && <p class="step-body">{s.body}</p>}
+        </div>
+      </li>
+    ))}
+  </ol>
+</Figure>
+
+<style>
+  .steps { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--bca-space-3); }
+  .step {
+    display: flex; gap: var(--bca-space-4); align-items: flex-start;
+    padding: var(--bca-space-4);
+    border: 1px solid var(--bca-border);
+    border-radius: var(--bca-radius-md);
+    background: var(--bca-paper);
+  }
+  .step-num {
+    flex: none; width: 32px; height: 32px; border-radius: 50%;
+    display: grid; place-items: center;
+    background: var(--bca-clarity); color: #fff; font-weight: 700;
+  }
+  .step-title { margin: 0; font-weight: 700; }
+  .step-body { margin: 2px 0 0; font-size: var(--bca-fs-small); color: var(--bca-fg-muted); }
+</style>
