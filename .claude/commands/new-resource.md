@@ -1,5 +1,5 @@
 ---
-description: Run the Bright Cave Resources pipeline (plan, research, write, edit, fact check, publish) for one article
+description: Run the Bright Cave Resources pipeline (plan, research, write, edit, SEO, fact check, publish) for one article
 argument-hint: [topic idea, or leave blank for suggestions]
 ---
 
@@ -11,8 +11,9 @@ Run these subagents in order. Pass each one the slug and pipeline folder `docs/r
 2. **resource-researcher**. If it reports a premise problem, stop and tell me.
 3. **resource-writer**.
 4. **voice-editor**.
-5. **fact-checker**. If the status is `NEEDS COLLEEN`, show me the flagged claims and any `[COLLEEN: ...]` placeholders, and wait.
-6. Show me a summary: title, word count, the voice editor's main changes, fact check status, and open placeholders. Ask whether to publish as draft, publish live, or revise.
-7. **resource-publisher**, only after I say to publish.
+5. **seo-editor**.
+6. **fact-checker**. If the status is `NEEDS COLLEEN`, show me the flagged claims and any `[COLLEEN: ...]` placeholders, and wait.
+7. Show me a summary: title, word count, the voice editor's and SEO editor's main changes, fact check status, and open placeholders. Ask whether to publish as draft, publish live, or revise.
+8. **resource-publisher**, only after I say to publish.
 
 Keep your own messages between steps short. Never use em dashes.

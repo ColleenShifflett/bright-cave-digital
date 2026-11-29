@@ -8,7 +8,7 @@ Copy everything into the root of the bright-cave-digital repo:
 
 ```
 .claude/agents/   resource-planner, resource-researcher, resource-writer,
-                  voice-editor, fact-checker, resource-publisher,
+                  voice-editor, seo-editor, fact-checker, resource-publisher,
                   linkedin-angles, linkedin-editor
 .claude/commands/ new-resource, linkedin, idea
 docs/content/ideas.md            your inbox
@@ -35,7 +35,7 @@ Agents read it, reuse your Thoughts wording, and move used items to **Used**. Th
 /new-resource <topic>      or just /new-resource for suggestions
 ```
 
-Planner, researcher, writer, voice editor, fact checker, publisher. You approve after the brief, after the fact check, and before publishing. Working files: `docs/resources/pipeline/<slug>/`.
+Planner, researcher, writer, voice editor, SEO editor, fact checker, publisher. You approve after the brief, after the fact check, and before publishing. Working files: `docs/resources/pipeline/<slug>/`.
 
 ## LinkedIn posts
 
