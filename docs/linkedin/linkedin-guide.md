@@ -32,7 +32,7 @@ The LinkedIn agents read this file. Colleen edits it as she learns what works.
 
 ## Graphic style
 
-Match the "Benchmarking from Scratch" look. Prompts use named slots, in her design language (not hex codes):
+Match the "Web Analytics Tag Testing Framework" look (reference prompt below). Prompts use named slots, in her design language (not hex codes):
 
 - Eyebrow kicker
 - Title
