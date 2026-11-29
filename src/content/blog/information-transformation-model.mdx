@@ -7,13 +7,21 @@ tags: ['web-strategy']
 draft: true
 ---
 
+import Compare from '../../components/diagrams/Compare.astro';
+import Flow from '../../components/diagrams/Flow.astro';
+
 The traditional marketing funnel describes what customers do. The information transformation model describes what changes within the customer. Your pages work better when they're planned around that change, because AI assistants now handle some of it before your visitor ever arrives.
 
 ## Traditional web analytics funnel reports count actions, not understanding
 
-The funnel started as a model of the mind. Lavidge and Steiner's hierarchy of effects (1961) ran from awareness through knowledge, liking, preference, and conviction to purchase, all of them states inside the buyer. The funnel as most sites measure it is something else: a count of actions. Sessions on top-of-funnel pages, clicks to a product page, form fills.
+The funnel started as a model of the mind. [Lavidge and Steiner's hierarchy of effects (1961)](https://doi.org/10.2307/1248516) ran from awareness through knowledge, liking, preference, and conviction to purchase, all of them states inside the buyer. The funnel as most sites measure it is something else: a count of actions. Sessions on top-of-funnel pages, clicks to a product page, form fills.
 
 Those numbers are useful, but they can't tell you whether someone left a page understanding more than when they arrived. A visitor can spend four minutes on your service page and still not know whether it fits their situation. Your analytics reporting logs that as engagement without recording deeper understanding.
+
+<Compare
+  left={{ label: 'Funnel reports count', items: ['Sessions on top-of-funnel pages', 'Clicks to a product page', 'Form fills'] }}
+  right={{ label: "They can't tell you", items: ['Whether someone left understanding more than when they arrived', 'Whether a four-minute visit answered their question'] }}
+/>
 
 ## The information transformation model
 
@@ -27,7 +35,7 @@ This is a conceptual model I've been building from my years of analytics and UX 
 | Conversion | I can make a confident decision. |
 | Loyalty | I understand the value to me. |
 
-Each statement is something your customer could say after a page did its job. GOV.UK content teams have long planned around user needs written the way a real user would say them, and that's a habit you can borrow whether you're building informational or marketing web content.
+Each statement is something your customer could say after a page did its job. GOV.UK content teams have long [planned around user needs](https://guidance.publishing.service.gov.uk/writing-to-gov-uk-standards/plan-manage-content/identify-user-needs/) written the way a real user would say them, and that's a habit you can borrow whether you're building informational or marketing web content.
 
 For each statement to come true, the page has a specific job:
 
@@ -43,21 +51,33 @@ These transformations aren't necessarily sequential. Someone may arrive from an 
 
 Picture that visitor. They asked an assistant to explain their problem and compare a few approaches, so they already understand their options. Then they land on your pricing page, and it opens with a paragraph about why the problem matters. They don't need that. They need to know what it costs, what it asks of them, and whether people like them succeed with it.
 
+<Flow
+  label="One visitor's path through the five transformations"
+  caption="The visitor from an AI assistant: the first two transformations happened before they reached your site."
+  items={[
+    { label: 'I recognize a need.', tag: 'AI assistant', tone: 'muted' },
+    { label: 'I understand my options.', tag: 'AI assistant', tone: 'muted' },
+    { label: 'I understand how things fit together.', tag: 'Your site' },
+    { label: 'I can make a confident decision.', tag: 'Your pricing page' },
+    { label: 'I understand the value to me.', tag: 'After purchase' },
+  ]}
+/>
+
 Teams in this spot often ask how to get AI traffic into the top of their funnel. The issue is that AI-referred visitors skipped stages the funnel assumes they need. The better question is which transformation each page delivers, and which ones an assistant already delivered for the visitor before they clicked.
 
-So each key page should stand on its own for the transformation it serves. Don't assume the visitor read the page before it. Pirolli and Card's information foraging theory helps here: people follow "information scent," the cues that signal a page holds what they're after. A page should make its transformation obvious within a few seconds.
+So each key page should stand on its own for the transformation it serves. Don't assume the visitor read the page before it. [Pirolli and Card's information foraging theory](https://doi.org/10.1037/0033-295X.106.4.643) helps here: people follow "information scent," the cues that signal a page holds what they're after. A page should make its transformation obvious within a few seconds.
 
 ## You no longer own the whole customer journey
 
 This is particularly important because businesses have historically assumed that they control the customer's information journey. Increasingly, they share that responsibility with external AI systems.
 
-The clearest sign of that shift is people reading AI answers instead of clicking. A 2025 Pew study of US adults found people clicked a traditional search result on 8% of visits when Google showed an AI summary, against 15% when it didn't, and clicked a link inside the summary only 1% of the time. Google disputes the framing, saying total organic clicks have been relatively stable year over year and average click quality has gone up. Either way, many of the people who do click have already read a summary.
+The clearest sign of that shift is people reading AI answers instead of clicking. A [2025 Pew study](https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/) of US adults found people clicked a traditional search result on 8% of visits when Google showed an AI summary, against 15% when it didn't, and clicked a link inside the summary only 1% of the time. Google [disputes the framing](https://blog.google/products/search/ai-search-driving-more-queries-higher-quality-clicks/), saying total organic clicks have been relatively stable year over year and average click quality has gone up. Either way, many of the people who do click have already read a summary.
 
-Search isn't going away. Google reported its fastest query growth in five years in Q3 2026. What's changing is how much of the journey happens inside the answer. Google says AI Overviews reach more than 2.5 billion monthly users, though it doesn't say how it counts a user. OpenAI says ChatGPT has 1.2 billion weekly users.
+Search isn't going away. Google reported its [fastest query growth in five years](https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q3-2026/) in Q3 2026. What's changing is how much of the journey happens inside the answer. Google says [AI Overviews reach more than 2.5 billion monthly users](https://blog.google/innovation-and-ai/sundar-pichai-io-2026/), though it doesn't say how it counts a user. OpenAI says [ChatGPT has 1.2 billion weekly users](https://openai.com/index/devday-2026-recap/).
 
-Direct referrals from assistants are still small: 0.46% of traffic across Ahrefs' 118,670-site panel in October 2026, against 27.55% from search engines. Many AI-influenced visitors likely show up as direct or branded search instead, so a referral report won't show you the whole picture.
+Direct referrals from assistants are still small: 0.46% of traffic across [Ahrefs' 118,670-site panel](https://ahrefs.com/benchmarks/ai-vs-search) in October 2026, against 27.55% from search engines. Many AI-influenced visitors likely show up as direct or branded search instead, so a referral report won't show you the whole picture.
 
-Buyers also tell us where the summary stops being enough. G2 found that 51% of B2B software buyers now start their research with an AI chatbot more often than with Google. Gartner found 45% of B2B buyers used generative AI during a recent purchase, mainly to gather vendor and product information, and 69% prefer to check AI-generated insights with a sales rep. On the consumer side, Gartner found that at most 11% of US consumers were willing to let AI make the purchase decision, and that was in lower-stakes categories.
+Buyers also tell us where the summary stops being enough. [G2 found](https://www.prnewswire.com/news-releases/new-g2-research-half-of-b2b-software-buyers-now-start-their-research-with-ai-chatbots-302742807.html) that 51% of B2B software buyers now start their research with an AI chatbot more often than with Google. [Gartner found 45% of B2B buyers](https://www.gartner.com/en/newsroom/press-releases/2026-05-20-gartner-survey-finds-sixty-nine-percent-of-b-two-b-buyers-turn-to-sales-reps-to-validate-ai-generated-insights) used generative AI during a recent purchase, mainly to gather vendor and product information, and 69% prefer to check AI-generated insights with a sales rep. On the consumer side, Gartner found that [at most 11% of US consumers](https://www.gartner.com/en/newsroom/press-releases/2026-05-27-gartner-survey-finds-consumers-want-ai-shopping-help-but-not-ai-purchase-decisions) were willing to let AI make the purchase decision, and that was in lower-stakes categories.
 
 AI helps people get to "I understand my options." Fit, confidence, and value are where they still look for a source they trust, and that's where your site earns its keep.
 
@@ -65,13 +85,13 @@ AI helps people get to "I understand my options." Fit, confidence, and value are
 
 The model borrows from ideas you may know. What it adds is a way to plan pages around them now that AI does some of the explaining. Here are some familiar adjacent concepts:
 
-- Jobs to be done is the closest in spirit. Clayton Christensen and colleagues define a job as the progress a person is trying to make in a particular circumstance. Bob Moesta and Chris Spiek's four forces explain why people do or don't switch. Jobs to be done asks what progress the customer wants. This model asks what they need to understand to make it.
+- Jobs to be done is the closest in spirit. [Clayton Christensen and colleagues](https://hbr.org/2016/09/know-your-customers-jobs-to-be-done) define a job as the progress a person is trying to make in a particular circumstance. Bob Moesta and Chris Spiek's [four forces](https://jobstobedone.org/the-four-forces/) explain why people do or don't switch. Jobs to be done asks what progress the customer wants. This model asks what they need to understand to make it.
 - Lavidge and Steiner's hierarchy of effects was modeling internal states back in 1961. It runs in a fixed order and ends at purchase. This model isn't sequential and continues past the sale.
-- Carol Kuhlthau's Information Search Process paired each research stage with changes in thoughts and feelings, and found that early information can raise uncertainty before it lowers it. Worth remembering: an AI summary may leave your visitor less sure, not more.
-- In Google's Messy Middle research, Alistair Rennie and Jonny Protheroe describe shoppers looping between exploration and evaluation. Their focus is the choice itself and the biases that shape it.
-- Gartner's B2B buying jobs, such as problem identification and solution exploration, get revisited throughout a purchase, and Gartner's sense-making research centers on building decision confidence. That's close kin to "I can make a confident decision."
-- McKinsey replaced the funnel with a loop in its 2009 consumer decision journey. In 2011, Google's ZMOT named the research moment that moved to search. Now part of that moment happens inside the AI answer.
-- Avinash Kaushik's See-Think-Do-Care groups audiences by intent and gives each group its own content and metrics. His framework segments audiences. This one names the understanding a page should produce.
+- Carol Kuhlthau's [Information Search Process](https://wp.comminfo.rutgers.edu/ckuhlthau/?p=437) paired each research stage with changes in thoughts and feelings, and found that early information can raise uncertainty before it lowers it. Worth remembering: an AI summary may leave your visitor less sure, not more.
+- In Google's [Messy Middle research](https://business.google.com/us/think/consumer-insights/navigating-purchase-behavior-and-decision-making/), Alistair Rennie and Jonny Protheroe describe shoppers looping between exploration and evaluation. Their focus is the choice itself and the biases that shape it.
+- Gartner's [B2B buying jobs](https://www.gartner.com/en/sales/insights/b2b-buying-journey), such as problem identification and solution exploration, get revisited throughout a purchase, and Gartner's [sense-making research](https://www.gartner.com/en/sales/insights/sense-maker-seller) centers on building decision confidence. That's close kin to "I can make a confident decision."
+- McKinsey replaced the funnel with a loop in its [2009 consumer decision journey](https://www.mckinsey.com/featured-insights/consumer-insights/the-consumer-decision-journey). In 2011, [Google's ZMOT](https://knowledge.wharton.upenn.edu/article/googles-jim-lecinski-on-what-the-zero-moment-of-truth-means-for-marketers/) named the research moment that moved to search. Now part of that moment happens inside the AI answer.
+- Avinash Kaushik's [See-Think-Do-Care](https://www.kaushik.net/avinash/see-think-do-content-marketing-measurement-business-framework/) groups audiences by intent and gives each group its own content and metrics. His framework segments audiences. This one names the understanding a page should produce.
 
 ## Put it to work: map your web pages to a transformation
 

@@ -1,0 +1,63 @@
+---
+/**
+ * A vertical flow of stages joined by a dotted line. Each stage can carry
+ * a small tag on the right (who or what handles it), and a tone:
+ *   'teal'  highlighted (default), 'muted' already handled / skipped, 'amber' attention
+ *
+ *   <Flow items={[
+ *     { label: 'I recognize a need.', tag: 'AI assistant', tone: 'muted' },
+ *     { label: 'I can make a confident decision.', tag: 'Your pricing page' },
+ *   ]} caption="Optional caption" />
+ */
+import Figure from './Figure.astro';
+
+interface Item { label: string; tag?: string; tone?: 'teal' | 'muted' | 'amber' }
+interface Props { items: Item[]; caption?: string; label?: string }
+const { items, caption, label = 'Flow' } = Astro.props;
+---
+<Figure caption={caption} label={label}>
+  <ol class="flow">
+    {items.map((it) => (
+      <li class={`flow-item flow-${it.tone ?? 'teal'}`}>
+        <span class="flow-dot" aria-hidden="true"></span>
+        <span class="flow-label">{it.label}</span>
+        {it.tag && <span class="flow-tag">{it.tag}</span>}
+      </li>
+    ))}
+  </ol>
+</Figure>
+
+<style>
+  .flow { list-style: none; margin: 0; padding: 0 0 0 var(--bca-space-6); position: relative; display: grid; gap: var(--bca-space-3); }
+  .flow::before {
+    content: ''; position: absolute; left: 7px; top: 12px; bottom: 12px;
+    border-left: 2px dotted var(--bca-clarity);
+  }
+  .flow-item {
+    position: relative;
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--bca-space-2);
+    padding: var(--bca-space-3) var(--bca-space-4);
+    border: 1px solid var(--bca-border);
+    border-radius: var(--bca-radius-md);
+    background: var(--bca-paper);
+  }
+  .flow-dot {
+    position: absolute; left: calc(-1 * var(--bca-space-6) + 1px); top: 50%; transform: translateY(-50%);
+    width: 14px; height: 14px; border-radius: 50%;
+    background: var(--bca-clarity); border: 3px solid #EAF5F4;
+  }
+  .flow-label { font-weight: 600; }
+  .flow-tag {
+    font-size: var(--bca-fs-caption); font-weight: 700;
+    letter-spacing: var(--bca-tracking-wide); text-transform: uppercase;
+    padding: 3px 10px; border-radius: var(--bca-radius-pill);
+    background: #EAF5F4; color: #0F766E;
+  }
+  .flow-muted { background: var(--bca-fog); }
+  .flow-muted .flow-label { color: var(--bca-fg-muted); font-weight: 500; }
+  .flow-muted .flow-dot { background: var(--bca-stone-2); border-color: var(--bca-fog-2); }
+  .flow-muted .flow-tag { background: var(--bca-fog-2); color: var(--bca-stone); }
+  .flow-amber { border-color: var(--bca-glow); }
+  .flow-amber .flow-dot { background: var(--bca-glow); border-color: #FDF6EA; }
+  .flow-amber .flow-tag { background: #FDF6EA; color: #B45309; }
+</style>

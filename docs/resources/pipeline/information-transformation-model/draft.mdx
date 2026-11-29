@@ -7,6 +7,9 @@ tags: ['web-strategy']
 draft: true
 ---
 
+import Compare from '../../components/diagrams/Compare.astro';
+import Flow from '../../components/diagrams/Flow.astro';
+
 The traditional marketing funnel describes what customers do. The information transformation model describes what changes within the customer. Your pages work better when they're planned around that change, because AI assistants now handle some of it before your visitor ever arrives.
 
 ## Traditional web analytics funnel reports count actions, not understanding
@@ -14,6 +17,11 @@ The traditional marketing funnel describes what customers do. The information tr
 The funnel started as a model of the mind. Lavidge and Steiner's hierarchy of effects (1961) ran from awareness through knowledge, liking, preference, and conviction to purchase, all of them states inside the buyer. {/* src: https://doi.org/10.2307/1248516 */} The funnel as most sites measure it is something else: a count of actions. Sessions on top-of-funnel pages, clicks to a product page, form fills.
 
 Those numbers are useful, but they can't tell you whether someone left a page understanding more than when they arrived. A visitor can spend four minutes on your service page and still not know whether it fits their situation. Your analytics reporting logs that as engagement without recording deeper understanding.
+
+<Compare
+  left={{ label: 'Funnel reports count', items: ['Sessions on top-of-funnel pages', 'Clicks to a product page', 'Form fills'] }}
+  right={{ label: "They can't tell you", items: ['Whether someone left understanding more than when they arrived', 'Whether a four-minute visit answered their question'] }}
+/>
 
 ## The information transformation model
 
@@ -42,6 +50,18 @@ For each statement to come true, the page has a specific job:
 These transformations aren't necessarily sequential. Someone may arrive from an AI assistant already educated about a problem but still need help making a decision.
 
 Picture that visitor. They asked an assistant to explain their problem and compare a few approaches, so they already understand their options. Then they land on your pricing page, and it opens with a paragraph about why the problem matters. They don't need that. They need to know what it costs, what it asks of them, and whether people like them succeed with it.
+
+<Flow
+  label="One visitor's path through the five transformations"
+  caption="The visitor from an AI assistant: the first two transformations happened before they reached your site."
+  items={[
+    { label: 'I recognize a need.', tag: 'AI assistant', tone: 'muted' },
+    { label: 'I understand my options.', tag: 'AI assistant', tone: 'muted' },
+    { label: 'I understand how things fit together.', tag: 'Your site' },
+    { label: 'I can make a confident decision.', tag: 'Your pricing page' },
+    { label: 'I understand the value to me.', tag: 'After purchase' },
+  ]}
+/>
 
 Teams in this spot often ask how to get AI traffic into the top of their funnel. The issue is that AI-referred visitors skipped stages the funnel assumes they need. The better question is which transformation each page delivers, and which ones an assistant already delivered for the visitor before they clicked.
 
