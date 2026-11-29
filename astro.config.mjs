@@ -14,6 +14,11 @@ export default defineConfig({
 
   output: 'static',
 
+  // Astro 7 defaults to JSX whitespace rules, which drop the space between text
+  // and a link or element on the next line ("substance.See our score").
+  // `true` keeps the Astro 5 behavior: compressed, but visually lossless.
+  compressHTML: true,
+
   // Permanent redirects for pages retired in the October 2026 site reset. The
   // Vercel adapter turns these into real 301s rather than meta-refresh pages.
   redirects: {
