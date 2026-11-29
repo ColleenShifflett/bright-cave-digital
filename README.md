@@ -67,3 +67,9 @@ frontmatter field (blog posts / resources).
   `https://brightcavedigital.com` — update `SITE_URL` there (and the `Sitemap:`
   line in `public/robots.txt`) if the production domain differs.
 - No CSS framework is wired up yet — markup is clean semantic HTML.
+
+## Content agents
+
+Claude Code subagents and commands for the Resources library and LinkedIn posts
+live in `.claude/`. See [docs/content-agents.md](docs/content-agents.md) for how
+to use `/idea`, `/new-resource`, and `/linkedin`.
