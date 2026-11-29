@@ -53,5 +53,6 @@ Diagram text comes from the article itself, never new claims. Keep comparisons t
 - Right-sized over sophisticated. Practical over impressive.
 - No em dashes, ever. Use a period, comma, colon, or parentheses instead.
 - "Bright Cave", two words, always.
+- Avoid every pattern in the "Trite AI patterns to cut" table in voice-guide.md. Open with the main idea, write literal headings that name their subject, and say things plainly instead of trying to sound good.
 
 Return: path to draft.mdx, word count, and a list of every `[COLLEEN: ...]` placeholder.
