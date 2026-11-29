@@ -12,18 +12,20 @@ Source of truth for the Resources agents. Colleen edits this file; agents only r
 
 ## Service areas (each article maps to one)
 
-1. **Web analytics**: GA4 and measurement foundations, tracking governance, tag testing. Diagnostic: GA4 Health Check.
-2. **Web strategy**: discoverability (SEO and GEO), content organization, information architecture, agent readiness. Diagnostic: Discoverability Scorecard.
-3. **AI strategy**: AI cost efficiency, governance, and employee empowerment (internal AI use).
+1. **Web analytics**: GA4 and measurement foundations, tracking governance, tag testing. Diagnostic: GA4 Health Check. Page: /web-analytics
+2. **Web strategy**: discoverability (SEO and GEO), content organization, information architecture, agent readiness. Diagnostic: Content Core Scorecard. Page: /web-strategy
+3. **AI strategy**: AI cost efficiency, governance, and employee empowerment (internal AI use). Diagnostic: AI Cost & Usage Review. Page: /ai-strategy
 
 ## Next steps an article can point to
 
-- A free diagnostic on a discovery call
-- Web Strategy Power Hour ($399)
-- Half-day AI-Era Foundational Web Analytics Roadmapping workshop ($4,500)
-- Free resources: tag testing framework, tracking governance guide and CSV template, 5-Day GA4 Fix Challenge
+These match /services. Point to the area page or /contact, nothing else.
 
-[COLLEEN: confirm current offers and links before agents use them]
+1. **Free diagnostic and discovery call** (the diagnostic for the article's area). Book at /contact. This is the default next step.
+2. **Half-day workshop ($2,500)**: a pre-work audit, a half-day working session, and a written plan within 48 hours.
+3. **Guided implementation**: a set number of months with a clear outcome, priced after the workshop. Every engagement ends with governance and training.
+4. **Check-ins ($1,000/month)**: optional, every two weeks, after implementation.
+
+Don't mention any other offer, price, or free download unless it's on the site.
 
 ## Core beliefs (every article serves at least one)
 

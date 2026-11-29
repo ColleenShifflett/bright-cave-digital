@@ -27,7 +27,7 @@ Create `docs/resources/pipeline/<slug>/brief.md` with:
 - **Reader**: who this is for, what they inherited or are stuck on, in one or two sentences
 - **The one idea**: the single takeaway, in one sentence
 - **Belief it serves**: quote the line from the brand brief
-- **Service area** and the natural next step for the reader (a diagnostic, the Power Hour, the workshop, a free kit)
+- **Service area** and the natural next step for the reader (see "Next steps" in brand-brief.md; usually the area's free diagnostic)
 - **Contrarian angle** if one exists ("they ask for X, the real issue is Y")
 - **Outline**: 4 to 7 section headings with one line each on what the section proves
 - **Research questions**: specific facts, figures, or current product behavior that must be verified (GA4 features, search and AI answer engine behavior, platform changes). Mark anything time-sensitive.

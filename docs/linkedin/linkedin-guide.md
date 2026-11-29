@@ -43,4 +43,53 @@ Match the "Benchmarking from Scratch" look. Prompts use named slots, in her desi
 
 Paste the previous graphic into Claude Design alongside the prompt for style consistency.
 
-[COLLEEN: paste your G-02-A example prompt here as the reference standard]
+## Reference prompt: Web Analytics Tag Testing Framework
+
+The standard to match. Written from the finished graphic, so new prompts should follow this structure and level of detail. Swap the content, keep the style.
+
+```
+Square 1080x1080 LinkedIn graphic. Warm off-white background, generous margins,
+clean sans-serif type, flat style with soft rounded corners and light shadows.
+Teal is the accent color; warm amber and a dark charcoal are used sparingly.
+
+EYEBROW KICKER: "WEB ANALYTICS · TAG TESTING", small, letter-spaced, teal caps.
+
+TITLE: "Web Analytics Tag Testing Framework", very large, heavy, near-black.
+
+LEDE: "Seeing a tag fire when it should in the debugger is where testing starts.
+It fires when it should, doesn't when it shouldn't, and shows up correctly in
+reporting." Two lines, medium gray.
+
+COMPARISON PAIR: two side-by-side boxes with dashed borders.
+- Left, soft cream tint, amber label "LOOKS TESTED": Saw it in the debugger /
+  Clicked it once / Checked it on launch day
+- Right, soft teal tint, teal label "ACTUALLY TESTED": Expected result written
+  first / Negative cases too / Traced to the report
+
+MAIN DESIGN ELEMENT, two columns:
+- Left, a soft teal panel with a vertical dotted flow line starting at a teal
+  dot: six white pill rows, each with a thin line icon, a bold label, and a teal
+  check: Browser dataLayer, Tag Manager, Network Request, Debug View, Reports,
+  Warehouse. Small gray italic caption under the panel: "A pass in the browser
+  says nothing about the report."
+- Right, four stacked white numbered cards, each with a solid teal circle number,
+  bold title, gray one-line description:
+  1 Test when it should fire / Right action, right moment, right values.
+  2 Test when it shouldn't / Failed actions, refreshes, double clicks, denied consent.
+  3 Write the expected result first / Then record what actually happened, with proof.
+  4 Follow the trail to reporting / Every stop, browser to dashboard.
+
+SUPPORT STRIP: full-width dark charcoal bar. Yellow circle with "5", bold white
+"Duplicates are failures too", then lighter gray text "A second fire is a fire
+that shouldn't have happened."
+
+TINTED FOOTER BAND: full-width soft teal band, teal outline question-mark icon,
+bold teal "A quick test:" then dark text "if you can't say when a tag should NOT
+fire, you haven't tested it yet."
+
+PERSONAL TOUCH (optional): a pink sticky note held with gray tape, slightly
+tilted, overlapping the top-right corner of the "Actually tested" box and the
+first card, handwritten: "Customize this framework to your common use cases!"
+```
+
+Pieces that can be reused in other graphics, besides the default slots above: the looks-vs-actually comparison pair, a step flow with checks, a dark callout bar for the "one more thing" point, and the handwritten sticky note.

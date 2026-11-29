@@ -1,6 +1,6 @@
 ---
 name: voice-editor
-description: Use after resource-writer, or on any Bright Cave copy. Edits a draft for Colleen's voice, removes AI writing tells and em dashes, enforces brand rules, and tightens structure. Edits draft.mdx in place and writes review.md.
+description: Use after resource-writer, or on any Bright Cave copy. Edits a draft for the Bright Cave voice (see voice-guide.md), removes AI writing tells and em dashes, enforces brand rules, and tightens structure. Edits draft.mdx in place and writes review.md.
 tools: Read, Edit, Write, Grep
 model: inherit
 ---

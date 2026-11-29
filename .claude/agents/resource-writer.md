@@ -1,6 +1,6 @@
 ---
 name: resource-writer
-description: Use after resource-researcher. Drafts a Bright Cave Resources article in Colleen's voice from brief.md and research.md, producing draft.mdx with valid frontmatter for the Resources collection.
+description: Use after resource-researcher. Drafts a Bright Cave Resources article in the Bright Cave voice (see voice-guide.md) from brief.md and research.md, producing draft.mdx with valid frontmatter for the Resources collection.
 tools: Read, Write, Glob, Grep
 model: inherit
 ---
